@@ -1,6 +1,6 @@
 // Twin Lanterns （双灯找不同） hand-in program (Node 22, standard library only).
-// The game itself lives in game/index.html: three moonlit scenes, each shown as two
-// near-identical canvas pictures with seven hidden differences to find, a magnifier,
+// The game itself lives in game/index.html: nine moonlit scenes, each shown as two
+// near-identical canvas pictures with nine hidden differences to find in 90 seconds, zoom/pan,
 // hints, a checklist and Web Audio sounds, all offline with no external assets.
 // This entrypoint copies game/ and screenshots/ beside this file into the output
 // directory and writes dossier.json there with the vendored make.fun library, which
@@ -19,7 +19,7 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const entryTitle = 'Twin Lanterns: a moonlit spot-the-difference game in three scenes';
+const entryTitle = 'Twin Lanterns: a moonlit spot-the-difference game: 9 levels, 9 differences each, 90-second countdown, zoom and pan';
 console.log(`Handing in ${entryTitle}`);
 
 mkdirSync(out, { recursive: true });
